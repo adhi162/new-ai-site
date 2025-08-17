@@ -1,34 +1,340 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #374151;
+  scroll-behavior: smooth;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Custom Olive Green Color Variables */
+:root {
+  --olive-50: #f8f8f6;
+  --olive-100: #e8e6e0;
+  --olive-200: #d3d0c4;
+  --olive-300: #b8b29f;
+  --olive-400: #9d9478;
+  --olive-500: #87805c;
+  --olive-600: #6b6647;
+  --olive-700: #565139;
+  --olive-800: #484230;
+  --olive-900: #3e392a;
+  
+  --sage-50: #f6f7f6;
+  --sage-100: #e4e7e4;
+  --sage-200: #c9d0c9;
+  --sage-300: #a6b3a6;
+  --sage-400: #7a8a7a;
+  --sage-500: #5a6b5a;
+  --sage-600: #465546;
+  --sage-700: #39453a;
+  --sage-800: #303a30;
+  --sage-900: #2a322a;
 }
 
-.App-link {
-    color: #61dafb;
+/* Olive color utilities */
+.text-olive-50 { color: var(--olive-50); }
+.text-olive-100 { color: var(--olive-100); }
+.text-olive-200 { color: var(--olive-200); }
+.text-olive-300 { color: var(--olive-300); }
+.text-olive-400 { color: var(--olive-400); }
+.text-olive-500 { color: var(--olive-500); }
+.text-olive-600 { color: var(--olive-600); }
+.text-olive-700 { color: var(--olive-700); }
+.text-olive-800 { color: var(--olive-800); }
+.text-olive-900 { color: var(--olive-900); }
+
+.bg-olive-50 { background-color: var(--olive-50); }
+.bg-olive-100 { background-color: var(--olive-100); }
+.bg-olive-200 { background-color: var(--olive-200); }
+.bg-olive-300 { background-color: var(--olive-300); }
+.bg-olive-400 { background-color: var(--olive-400); }
+.bg-olive-500 { background-color: var(--olive-500); }
+.bg-olive-600 { background-color: var(--olive-600); }
+.bg-olive-700 { background-color: var(--olive-700); }
+.bg-olive-800 { background-color: var(--olive-800); }
+.bg-olive-900 { background-color: var(--olive-900); }
+
+.border-olive-50 { border-color: var(--olive-50); }
+.border-olive-100 { border-color: var(--olive-100); }
+.border-olive-200 { border-color: var(--olive-200); }
+.border-olive-300 { border-color: var(--olive-300); }
+.border-olive-400 { border-color: var(--olive-400); }
+.border-olive-500 { border-color: var(--olive-500); }
+.border-olive-600 { border-color: var(--olive-600); }
+.border-olive-700 { border-color: var(--olive-700); }
+.border-olive-800 { border-color: var(--olive-800); }
+.border-olive-900 { border-color: var(--olive-900); }
+
+.hover\:bg-olive-50:hover { background-color: var(--olive-50); }
+.hover\:bg-olive-100:hover { background-color: var(--olive-100); }
+.hover\:bg-olive-200:hover { background-color: var(--olive-200); }
+.hover\:bg-olive-300:hover { background-color: var(--olive-300); }
+.hover\:bg-olive-400:hover { background-color: var(--olive-400); }
+.hover\:bg-olive-500:hover { background-color: var(--olive-500); }
+.hover\:bg-olive-600:hover { background-color: var(--olive-600); }
+.hover\:bg-olive-700:hover { background-color: var(--olive-700); }
+.hover\:bg-olive-800:hover { background-color: var(--olive-800); }
+.hover\:bg-olive-900:hover { background-color: var(--olive-900); }
+
+.hover\:text-olive-50:hover { color: var(--olive-50); }
+.hover\:text-olive-100:hover { color: var(--olive-100); }
+.hover\:text-olive-200:hover { color: var(--olive-200); }
+.hover\:text-olive-300:hover { color: var(--olive-300); }
+.hover\:text-olive-400:hover { color: var(--olive-400); }
+.hover\:text-olive-500:hover { color: var(--olive-500); }
+.hover\:text-olive-600:hover { color: var(--olive-600); }
+.hover\:text-olive-700:hover { color: var(--olive-700); }
+.hover\:text-olive-800:hover { color: var(--olive-800); }
+.hover\:text-olive-900:hover { color: var(--olive-900); }
+
+.hover\:border-olive-50:hover { border-color: var(--olive-50); }
+.hover\:border-olive-100:hover { border-color: var(--olive-100); }
+.hover\:border-olive-200:hover { border-color: var(--olive-200); }
+.hover\:border-olive-300:hover { border-color: var(--olive-300); }
+.hover\:border-olive-400:hover { border-color: var(--olive-400); }
+.hover\:border-olive-500:hover { border-color: var(--olive-500); }
+.hover\:border-olive-600:hover { border-color: var(--olive-600); }
+.hover\:border-olive-700:hover { border-color: var(--olive-700); }
+.hover\:border-olive-800:hover { border-color: var(--olive-800); }
+.hover\:border-olive-900:hover { border-color: var(--olive-900); }
+
+/* Sage color utilities */
+.bg-sage-50 { background-color: var(--sage-50); }
+.bg-sage-100 { background-color: var(--sage-100); }
+.bg-sage-200 { background-color: var(--sage-200); }
+.bg-sage-300 { background-color: var(--sage-300); }
+.bg-sage-400 { background-color: var(--sage-400); }
+.bg-sage-500 { background-color: var(--sage-500); }
+.bg-sage-600 { background-color: var(--sage-600); }
+.bg-sage-700 { background-color: var(--sage-700); }
+.bg-sage-800 { background-color: var(--sage-800); }
+.bg-sage-900 { background-color: var(--sage-900); }
+
+/* Gradient utilities */
+.from-olive-50 { --tw-gradient-from: var(--olive-50); }
+.from-olive-100 { --tw-gradient-from: var(--olive-100); }
+.from-olive-200 { --tw-gradient-from: var(--olive-200); }
+.from-olive-300 { --tw-gradient-from: var(--olive-300); }
+.from-olive-400 { --tw-gradient-from: var(--olive-400); }
+.from-olive-500 { --tw-gradient-from: var(--olive-500); }
+.from-olive-600 { --tw-gradient-from: var(--olive-600); }
+.from-olive-700 { --tw-gradient-from: var(--olive-700); }
+.from-olive-800 { --tw-gradient-from: var(--olive-800); }
+.from-olive-900 { --tw-gradient-from: var(--olive-900); }
+
+.to-sage-50 { --tw-gradient-to: var(--sage-50); }
+.to-sage-100 { --tw-gradient-to: var(--sage-100); }
+.to-sage-200 { --tw-gradient-to: var(--sage-200); }
+.to-sage-300 { --tw-gradient-to: var(--sage-300); }
+.to-sage-400 { --tw-gradient-to: var(--sage-400); }
+.to-sage-500 { --tw-gradient-to: var(--sage-500); }
+.to-sage-600 { --tw-gradient-to: var(--sage-600); }
+.to-sage-700 { --tw-gradient-to: var(--sage-700); }
+.to-sage-800 { --tw-gradient-to: var(--sage-800); }
+.to-sage-900 { --tw-gradient-to: var(--sage-900); }
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Enhanced hover effects */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Glass morphism effect */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--olive-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--olive-600);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--olive-700);
+}
+
+/* Enhanced button styles */
+.btn-olive {
+  background: linear-gradient(135deg, var(--olive-600), var(--olive-700));
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-olive:hover {
+  background: linear-gradient(135deg, var(--olive-700), var(--olive-800));
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Image overlay effects */
+.image-overlay {
+  position: relative;
+  overflow: hidden;
+}
+
+.image-overlay::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(107, 102, 71, 0.8) 0%,
+    rgba(86, 81, 57, 0.6) 100%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.image-overlay:hover::after {
+  opacity: 1;
+}
+
+/* Typography enhancements */
+.text-gradient {
+  background: linear-gradient(135deg, var(--olive-600), var(--olive-800));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Loading animation */
+.loading-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+/* Form focus styles */
+.form-input:focus {
+  outline: none;
+  border-color: var(--olive-600);
+  box-shadow: 0 0 0 3px rgba(107, 102, 71, 0.1);
+}
+
+/* Custom section dividers */
+.section-divider {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--olive-200),
+    transparent
+  );
+  height: 1px;
+  width: 100%;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .text-responsive {
+    font-size: clamp(1.5rem, 4vw, 3rem);
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus styles for keyboard navigation */
+.focus-ring:focus {
+  outline: 2px solid var(--olive-600);
+  outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+  * {
+    background: white !important;
+    color: black !important;
+  }
 }
