@@ -941,7 +941,7 @@ const App = () => {
                     </Button>
                     {submitStatus === 'success' && (
                       <p className="text-green-600 text-sm">Thank you! We'll contact you within 24 hours.</p>
-                    </div>
+                    )}
                     {submitStatus === 'error' && (
                       <p className="text-red-600 text-sm">Something went wrong. Please try again or call us directly.</p>
                     )}
